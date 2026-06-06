@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "laba2_1": {
+      "commandName": "Project",
+      "debugEngines": "native"
+    }
+  }
+}
